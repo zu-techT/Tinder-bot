@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ZuAuto Messenger</string>
+    <string name="accessibility_desc">Automates sending personalized opener messages to new matches on Tinder.</string>
+</resources>
